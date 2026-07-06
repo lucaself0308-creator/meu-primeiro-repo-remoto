@@ -10,8 +10,9 @@ Este foi o meu primeiro repositório remoto criado para trabalhar com github!
 
 ## Comandos Básicos Remotos
 
-- git remote add origin url - conecta repo remoto
+- git remote add origin url - conecta repo remoto"
 - git push origin(nome do repo remoto) branch
+- git clone (SSH) __dirname
 
 teste
 
